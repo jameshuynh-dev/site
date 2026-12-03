@@ -134,7 +134,7 @@
                 <h3 id="wave-title">Wave</h3>
               </div>
               <ul class="chips" aria-label="Built with">
-                <li>C++</li><li>ESP32-S3</li><li>Python</li><li>Whisper</li>
+                <li>C++</li><li>ESP32-S3</li><li>C# / WPF</li><li>Python</li>
               </ul>
             </div>
             <p class="project-lede">
@@ -143,9 +143,9 @@
               instead of forgotten.
             </p>
             <ul class="plain-list">
-              <li>Hardware: an ESP32-S3 board with a built-in microphone, microSD storage and a rechargeable battery, kept under $30</li>
-              <li>Firmware in C++ for button-triggered audio capture; a Python server for transcription and labeling</li>
-              <li>Next: a small status screen for battery and recording, then a 3D-printed case</li>
+              <li><b>Firmware &amp; hardware:</b> a sub-$30 ESP32-S3 wearable with an onboard microphone, microSD fallback storage and LiPo power, running C++ firmware for button-triggered recording and resilient Wi-Fi uploads</li>
+              <li><b>Simulator:</b> a C# / WPF (MVVM) desktop app that models the device's states, shows live audio and telemetry gauges, and runs hardware-in-the-loop tests next to the physical prototype</li>
+              <li><b>Backend &amp; fault testing:</b> a Python server for transcription and LLM auto-labeling, with the simulator injecting Wi-Fi dropouts to verify the microSD buffer recovers cleanly</li>
             </ul>
           </article>
 
@@ -291,29 +291,27 @@
                 <div class="item">
                   <p class="row"><span><b>Wave</b> <span class="sep">|</span> <i>Embedded Wearable, Voice-Note Device (In Progress)</i></span><span>Dec 2026 – Present</span></p>
                   <ul>
-                    <li>Designing a one-button wearable that records voice notes and sends them over Wi-Fi to a server for speech-to-text transcription.</li>
-                    <li>Selected ESP32-S3 hardware with an onboard PDM microphone, microSD storage, and a rechargeable LiPo battery to keep each unit under $30.</li>
-                    <li>Developing C++ firmware for button-triggered audio capture and a Python server that transcribes notes and auto-labels them with an LLM.</li>
+                    <li><b>Embedded Firmware &amp; Hardware:</b> Designing a sub-$30 ESP32-S3 wearable with an onboard PDM microphone, microSD fallback storage, and LiPo power management; developing C++ firmware for button-triggered audio capture and resilient Wi-Fi transmission.</li>
+                    <li><b>C# / WPF Simulation Software:</b> Developing an interactive desktop simulator in C# and WPF (MVVM) that models device state behavior, renders real-time audio/telemetry gauges, and enables hardware-in-the-loop testing alongside physical prototypes.</li>
+                    <li><b>Backend &amp; Fault-Tolerance Testing:</b> Building a Python ingestion server for speech-to-text transcription and LLM auto-labeling, using the WPF simulator to inject Wi-Fi dropouts and verify offline microSD buffering and recovery.</li>
                   </ul>
                 </div>
                 <div class="item">
-                  <p class="row"><span><b>SynthSET</b> <span class="sep">|</span> <i>Team Project, Architecture &amp; System Design Lead (In Progress)</i></span><span>Nov 2026 – Present</span></p>
+                  <p class="row"><span><b>SynthSET</b> <span class="sep">|</span> <i>Team Project, System Design Lead (In Progress)</i></span><span>Nov 2026 – Present</span></p>
                   <p class="note"><a href="https://synthset-production.up.railway.app" target="_blank" rel="noopener noreferrer">synthset-production.up.railway.app</a></p>
                   <ul>
                     <li>Led architecture and system-level design in a 4-person team's Software Design Specification for a synthetic image dataset tool.</li>
                     <li>Designed a layered client/server MVC architecture across a browser client, Node.js/Express server, SQLite, and 3 external APIs.</li>
                     <li>Created a UML component hierarchy and 4 sequence diagrams tracing each use case to the subsystems that carry it out.</li>
-                    <li>Defined performance and reliability requirements: sub-2s loads for 1,000 events, 95% success target, 3-retry failure handling.</li>
                     <li>Set up the GitHub repository and continuous deployment to Railway, auto-redeploying the live site on every push to main.</li>
                   </ul>
                 </div>
                 <div class="item">
                   <p class="row"><span><b>FeeshTank</b> <span class="sep">|</span> <i>Client Project, Twitch Stream Overlay</i></span><span>Nov 2026 – Present</span></p>
-                  <p class="note"><a href="https://feeshtank-production.up.railway.app" target="_blank" rel="noopener noreferrer">feeshtank-production.up.railway.app</a> <span class="sep">|</span> Code: <a href="https://github.com/jameshuynh-dev/feeshtank" target="_blank" rel="noopener noreferrer">github.com/jameshuynh-dev/feeshtank</a></p>
+                  <p class="note"><a href="https://feeshtank-production.up.railway.app" target="_blank" rel="noopener noreferrer">feeshtank-production.up.railway.app</a></p>
                   <ul>
                     <li>Built a free full-stack TypeScript app (React, Fastify, PostgreSQL) where viewers' crayon drawings swim across a stream.</li>
-                    <li>Built a real-time approval queue over WebSockets where streamers keep each drawing for a stream, a week, or forever.</li>
-                    <li>Verified core flows with 60 Vitest unit/integration tests and Playwright end-to-end tests covering approvals and webhooks.</li>
+                    <li>Built a real-time approval queue over WebSockets.</li>
                     <li>Hardened the server with input validation (Zod), security headers, and rate limiting; containerized with Docker.</li>
                   </ul>
                 </div>
@@ -335,8 +333,8 @@
               <section>
                 <h4>Technical Skills</h4>
                 <p class="note"><b>Languages:</b> C++, Python, Java, TypeScript, JavaScript, SQL, HTML/CSS</p>
-                <p class="note"><b>Frameworks:</b> Node.js, Express, Fastify, React</p>
-                <p class="note"><b>Testing:</b> Unit, integration, and end-to-end testing, Vitest, Playwright</p>
+                <p class="note"><b>Frameworks:</b> Node.js, React</p>
+                <p class="note"><b>Testing:</b> Unit, integration, and end-to-end testing</p>
                 <p class="note"><b>Design &amp; Documentation:</b> UML (component, sequence, class diagrams), Software Design Specifications, MVC, layered architecture</p>
                 <p class="note"><b>Tools &amp; DevOps:</b> Git, GitHub, Docker, PostgreSQL, SQLite, Railway, VS Code</p>
               </section>
