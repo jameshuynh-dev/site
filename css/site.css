@@ -479,20 +479,7 @@
     radial-gradient(90% 70% at 100% 0%, rgba(230, 222, 242, 0.85), transparent 60%),
     linear-gradient(165deg, var(--ivory), var(--cream-2));
 }
-.project.feature::after {
-  content: "featured ✦";
-  position: absolute;
-  top: -13px;
-  right: 26px;
-  padding: 3px 14px 5px;
-  border-radius: 8px;
-  background: var(--gold-soft);
-  color: var(--navy);
-  font-weight: 800;
-  font-size: 0.85rem;
-  line-height: 1.2;
-  box-shadow: 0 0 0 1.5px var(--navy), 0 6px 12px -6px rgba(30, 24, 45, 0.6);
-}
+
 
 .project-top {
   display: flex;
@@ -655,7 +642,6 @@
 }
 @media (max-width: 600px) {
   .shot-thumbs { gap: 6px; }
-  .project.feature::after { right: 16px; }
 }
 
 /* ---------- resume ---------- */
@@ -885,3 +871,6 @@
 .project-link a { color: var(--navy); text-underline-offset: 3px; }
 .project-lede code { font-size: 0.9em; padding: 1px 6px; border-radius: 6px; background: var(--cream); }
 .gallery-contain .shot-main img, .gallery-contain .shot-thumb img { object-fit: contain; object-position: center; background: #fff; }
+
+/* square nav buttons */
+.pills .pill, .pills .pill::before, .pills .pill::after, .pills .pill-bead { border-radius: 0 !important; }
