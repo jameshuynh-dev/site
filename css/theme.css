@@ -37,8 +37,8 @@
   --radius-patch: 22px;
   --radius-pill: 999px;
 
-  --stitch: 2px dashed color-mix(in srgb, var(--gold) 70%, transparent);
-  --stitch-soft: 1.5px dashed color-mix(in srgb, var(--ink-faint) 45%, transparent);
+  --stitch: none;
+  --stitch-soft: none;
 
   --shadow-plush:
     inset 0 2px 0 rgba(255, 255, 255, 0.7),

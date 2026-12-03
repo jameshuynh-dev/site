@@ -19,8 +19,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/theme.css?v=20261110a" />
-  <link rel="stylesheet" href="css/site.css?v=20261110a" />
+  <link rel="stylesheet" href="css/theme.css?v=20261203a" />
+  <link rel="stylesheet" href="css/site.css?v=20261203a" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -124,89 +124,119 @@
 
         <section class="view" id="projects" data-view-panel="projects" aria-label="Projects">
           <header class="view-head">
-            <p class="hand-note" data-rise>things I've made for real people</p>
+            <p class="hand-note" data-rise>things I've built and studied</p>
             <h2 data-rise>Projects</h2>
           </header>
+
+          <article class="project" data-rise aria-labelledby="wave-title">
+            <div class="project-top">
+              <div>
+                <p class="kicker"><span class="dot"></span>In progress · embedded hardware</p>
+                <h3 id="wave-title">Wave</h3>
+              </div>
+              <ul class="chips" aria-label="Built with">
+                <li>C++</li><li>ESP32-S3</li><li>Python</li><li>Whisper</li>
+              </ul>
+            </div>
+            <p class="project-lede">
+              A one-button wearable for voice notes. Hold the button and it records; let go and the clip goes over
+              Wi-Fi to a small server that transcribes it and files it under a label, so thoughts end up written down
+              instead of forgotten.
+            </p>
+            <ul class="plain-list">
+              <li>Hardware: an ESP32-S3 board with a built-in microphone, microSD storage and a rechargeable battery, kept under $30</li>
+              <li>Firmware in C++ for button-triggered audio capture; a Python server for transcription and labeling</li>
+              <li>Next: a small status screen for battery and recording, then a 3D-printed case</li>
+            </ul>
+          </article>
 
           <article class="project feature" data-rise aria-labelledby="feesh-title">
             <div class="project-top">
               <div>
-                <p class="kicker"><span class="dot"></span>Client project · Twitch donations</p>
+                <p class="kicker"><span class="dot"></span>Client project · Twitch overlay</p>
                 <h3 id="feesh-title">FeeshTank</h3>
               </div>
-              <ul class="chips" aria-label="What I did">
-                <li>TypeScript</li><li>React</li><li>Fastify</li><li>PostgreSQL</li><li>Stripe</li><li>Twitch API</li><li>WebSockets</li>
+              <ul class="chips" aria-label="Built with">
+                <li>TypeScript</li><li>React</li><li>Fastify</li><li>PostgreSQL</li><li>Twitch API</li><li>WebSockets</li>
               </ul>
             </div>
-
             <p class="project-lede">
-              A Twitch donation app where a donation swims across the stream. Viewers draw a fish
-              (or a jelly, or a star) in crayon on a fish template. The streamer approves it before it
-              shows up live on their OBS overlay. Built for a client from a rough idea to a working
-              product and led the technical side.
+              A free Twitch overlay where viewers draw a fish, a jelly or a star in crayon and watch it swim across the
+              stream with their name under it. Nothing goes live until the streamer approves it, and they decide if it
+              stays for the stream, a week, or for good. Chat can join in too, with commands like <code>!spawn</code> and <code>!feed</code>.
             </p>
-
+            <p class="project-link"><a href="https://feeshtank-production.up.railway.app" target="_blank" rel="noopener noreferrer">feeshtank-production.up.railway.app</a></p>
             <div class="gallery" data-gallery>
               <button class="shot-main" type="button" aria-label="Open screenshot larger">
-                <img src="img/projects/feeshtank-1.webp" alt="FeeshTank landing page: hand-drawn crayon fish, a jellyfish and a rocket swimming under the headline Every donation swims across your stream" width="1440" height="900" />
+                <img src="img/projects/feeshtank-1.webp" alt="The FeeshTank drawing demo: a blue crayon star drawn on lined paper, with motion styles and a crayon palette" width="1371" height="868" loading="lazy" />
               </button>
               <div class="shot-thumbs" role="list">
-                <button class="shot-thumb" type="button" role="listitem" aria-pressed="true"><img src="img/projects/feeshtank-1.webp" alt="FeeshTank landing page: hand-drawn crayon fish, a jellyfish and a rocket swimming under the headline Every donation swims across your stream" width="1440" height="900" loading="lazy" /></button>
-                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/feeshtank-2.webp" alt="The FeeshTank drawing page: a crayon fish on lined paper, a crayon palette, motion styles, and the Guppy, Koi and Whale tiers" width="1440" height="1279" loading="lazy" /></button>
-                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/feeshtank-3.webp" alt="Drawing with the tracing guide on, with a blank-paper warning above the send button" width="1440" height="1279" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="true"><img src="img/projects/feeshtank-1.webp" alt="The FeeshTank drawing demo: a blue crayon star drawn on lined paper, with motion styles and a crayon palette" width="1371" height="868" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/feeshtank-2.webp" alt="A viewer's crayon car waiting in the streamer's approval queue with Approve and Pass buttons" width="1371" height="868" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/feeshtank-3.webp" alt="The bottom of the FeeshTank page: a sea floor with crayon seaweed, coral, a rubber duck, a treasure chest and a castle" width="1371" height="868" loading="lazy" /></button>
               </div>
             </div>
-
-            <ol class="steps" aria-label="How it came together">
-              <li>
-                <h4>Requirements elicitation</h4>
-                <p>Sat down with the client to turn the idea into clear, testable requirements before any code.</p>
-              </li>
-              <li>
-                <h4>Choosing the architecture</h4>
-                <p>Weighed the options against those requirements and picked the stack and structure we built on.</p>
-              </li>
-              <li>
-                <h4>Designer + client</h4>
-                <p>Worked with a graphic designer and the client to bring the look to life without losing what it needed to do.</p>
-              </li>
-              <li>
-                <h4>Security audits + review</h4>
-                <p>Ran security audits and reviewed code so what shipped was something I'd stand behind.</p>
-              </li>
-            </ol>
           </article>
 
-          <article class="project" data-rise aria-labelledby="mimi-title">
+          <article class="project" data-rise aria-labelledby="synth-title">
             <div class="project-top">
               <div>
-                <p class="kicker"><span class="dot"></span>Discord stream alert bot · built for a VTuber community</p>
-                <h3 id="mimi-title">Mimi Bot</h3>
+                <p class="kicker"><span class="dot"></span>Team project · architecture &amp; system design lead</p>
+                <h3 id="synth-title">SynthSET</h3>
               </div>
               <ul class="chips" aria-label="Built with">
-                <li>Python</li><li>discord.py</li><li>Twitch API</li><li>Google Cloud</li>
+                <li>Node.js</li><li>Express</li><li>SQLite</li><li>UML</li>
               </ul>
             </div>
-
-            <div class="mimi">
-              <div class="mimi-text">
-                <h4 class="mini-head">The task</h4>
-                <p>
-                  The client wanted their own custom, private Discord bot to fulfill their needs. The goal
-                  was to create a bot that could announce Twitch streams and have certain features.
-                </p>
-                <h4 class="mini-head">What the Discord bot does</h4>
-                <ul class="star-list">
-                  <li>Uses the Discord and Twitch APIs to send alerts to a chosen channel</li>
-                  <li>When a stream ends, the embed updates to reflect the stream's end and how long it lasted</li>
-                  <li>Each member gets their own custom colors and messages</li>
-                  <li>Custom commands let the client control the bot's actions</li>
-                </ul>
+            <p class="project-lede">
+              A web tool for researchers that generates and manages synthetic image datasets. Each event gets three
+              images: one from the basic details, one with verified weather, season and lighting added, and one revised
+              using AI feedback. On a four-person team, I owned the architecture and system-level design in our
+              Software Design Specification.
+            </p>
+            <ul class="plain-list">
+              <li>Designed a layered client/server architecture using MVC, keeping API keys on the server</li>
+              <li>Drew the subsystem hierarchy chart and the sequence diagrams for each main use case</li>
+              <li>Set performance targets and failure handling, and set up the repo with automatic deploys to Railway</li>
+            </ul>
+            <p class="project-link"><a href="https://synthset-production.up.railway.app" target="_blank" rel="noopener noreferrer">synthset-production.up.railway.app</a></p>
+            <div class="gallery gallery-contain" data-gallery>
+              <button class="shot-main" type="button" aria-label="Open screenshot larger">
+                <img src="img/projects/synthset-1.webp" alt="SynthSET hierarchy chart: Presentation, Application Control, Generation Services, Data Management and External Services subsystems with their components" width="1600" height="623" loading="lazy" />
+              </button>
+              <div class="shot-thumbs" role="list">
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="true"><img src="img/projects/synthset-1.webp" alt="SynthSET hierarchy chart: Presentation, Application Control, Generation Services, Data Management and External Services subsystems with their components" width="1600" height="623" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/synthset-2.webp" alt="Sequence diagram for generating Group A and Group B images, from the researcher clicking Generate through saving each image" width="1600" height="1365" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/synthset-3.webp" alt="Sequence diagram for generating Group C images with AI feedback and retry handling" width="1600" height="957" loading="lazy" /></button>
               </div>
-              <div class="gallery gallery-single" data-gallery>
-                <button class="shot-main" type="button" aria-label="Open screenshot larger">
-                  <img src="img/projects/mimi-alerts.webp" alt="Two Mimi alerts in Discord after their streams ended, each with its own embed color, the game, how long the stream lasted, and a Visit Channel button. Usernames and stream titles are redacted." width="900" height="1286" loading="lazy" />
-                </button>
+            </div>
+          </article>
+
+          <article class="project" data-rise aria-labelledby="contrails-title">
+            <div class="project-top">
+              <div>
+                <p class="kicker"><span class="dot"></span>Cybersecurity research · CMSC 4083 · Fall 2026</p>
+                <h3 id="contrails-title">Contrails</h3>
+              </div>
+              <ul class="chips" aria-label="Topics">
+                <li>AI security</li><li>Threat research</li><li>CVE</li><li>CISA KEV</li><li>FBI IC3</li>
+              </ul>
+            </div>
+            <p class="project-lede">
+              A research project on how AI has changed cyberattacks. I built a sourced timeline of ten documented
+              incidents from 2019 to 2026, grouped into five levels by how much of the work AI did, then compared AI's
+              growth with a decade of vulnerability and cybercrime data. The short version: AI's role in attacks has
+              escalated fast, while the yearly totals haven't broken above trend yet.
+            </p>
+            <p class="project-link"><a href="https://contrails-production.up.railway.app" target="_blank" rel="noopener noreferrer">contrails-production.up.railway.app</a></p>
+            <div class="gallery" data-gallery>
+              <button class="shot-main" type="button" aria-label="Open screenshot larger">
+                <img src="img/projects/contrails-1.webp" alt="The Contrails timeline of AI-enabled cyberattacks from 2019 to 2026, with five escalation levels above it" width="1440" height="900" loading="lazy" />
+              </button>
+              <div class="shot-thumbs" role="list">
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="true"><img src="img/projects/contrails-1.webp" alt="The Contrails timeline of AI-enabled cyberattacks from 2019 to 2026, with five escalation levels above it" width="1440" height="900" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/contrails-2.webp" alt="Chart comparing AI research growth with CVEs, exploited vulnerabilities and FBI cybercrime data from 2015 to 2025" width="1440" height="900" loading="lazy" /></button>
+                <button class="shot-thumb" type="button" role="listitem" aria-pressed="false"><img src="img/projects/contrails-3.webp" alt="Incident cards for AI-enabled attacks, each with how AI was used, the impact and a source" width="1440" height="900" loading="lazy" /></button>
               </div>
             </div>
           </article>
@@ -240,6 +270,7 @@
                   <a href="https://www.linkedin.com/in/jameshuynh-dev/" target="_blank" rel="noopener noreferrer">linkedin.com/in/jameshuynh-dev</a>
                   <a href="https://github.com/jameshuynh-dev" target="_blank" rel="noopener noreferrer">github.com/jameshuynh-dev</a>
                   <a href="https://dearhuynh.com">dearhuynh.com</a>
+                  <span>U.S. Citizen</span>
                 </p>
               </header>
 
@@ -247,55 +278,68 @@
                 <h4>Education</h4>
                 <div class="item">
                   <p class="row"><b>University of Central Oklahoma</b><span>Edmond, OK</span></p>
-                  <p class="row sub"><i>Bachelor of Science in Computer Science, GPA: 3.66</i><i>Expected Dec. 2027</i></p>
+                  <p class="row sub"><i>Bachelor of Science in Computer Science, GPA: 3.8</i><i>Expected Dec. 2027</i></p>
                 </div>
                 <div class="item">
                   <p class="row"><b>Oklahoma City Community College</b><span>Oklahoma City, OK</span></p>
-                  <p class="row sub"><i>Associate of Science in Computer Science</i><i>2024 – 2025</i></p>
+                  <p class="row sub"><i>Associate of Science in Computer Science, GPA: 3.8</i><i>2024 – 2025</i></p>
                 </div>
-                <p class="note"><b>Relevant Coursework:</b> Linear Algebra, Discrete Mathematics, Software Engineering, Computer Organization &amp; Architecture II, Digital Logic, C++ Programming, Cybersecurity, Statistics, Software Development</p>
-                <p class="note"><b>Upcoming Coursework:</b> Artificial Intelligence, Machine Learning, Deep Learning</p>
+                <p class="note"><b>Relevant Coursework:</b> Computer Organization &amp; Architecture II (MARIE Assembly), Cybersecurity, Software Engineering (UML, Requirements), C++ Programming, Digital Logic, Linear Algebra, Discrete Mathematics</p>
               </section>
 
               <section>
                 <h4>Projects</h4>
                 <div class="item">
-                  <p class="row"><span><b>FeeshTank</b> <span class="sep">|</span> <i>Twitch Donation App (Client Project)</i></span><span>2026</span></p>
-                  <p class="note"><b>Tech Stack:</b> TypeScript, React, Node.js (Fastify), PostgreSQL, Stripe, WebSockets, Docker, Railway</p>
+                  <p class="row"><span><b>Wave</b> <span class="sep">|</span> <i>Embedded Wearable, Voice-Note Device (In Progress)</i></span><span>Dec 2026 – Present</span></p>
                   <ul>
-                    <li>Built a Twitch donation app where viewers draw a fish that swims across the stream through an OBS overlay once approved by the streamer.</li>
-                    <li>Led requirements elicitation with the client, defining core feature sets including donation tiers and hold-until-approved payment processing.</li>
-                    <li>Architected application structure and designed user interfaces in collaboration with a graphic designer and the client.</li>
-                    <li>Executed security audits and code reviews throughout development to ensure code quality and maintainability.</li>
-                    <li>Wrote unit and end-to-end tests with Vitest and Playwright covering webhooks, tank logic, and the full donation flow.</li>
+                    <li>Designing a one-button wearable that records voice notes and sends them over Wi-Fi to a server for speech-to-text transcription.</li>
+                    <li>Selected ESP32-S3 hardware with an onboard PDM microphone, microSD storage, and a rechargeable LiPo battery to keep each unit under $30.</li>
+                    <li>Developing C++ firmware for button-triggered audio capture and a Python server that transcribes notes and auto-labels them with an LLM.</li>
                   </ul>
                 </div>
                 <div class="item">
-                  <p class="row"><span><b>Custom Alerts Discord Bot</b> <span class="sep">|</span> <i>Client Project</i></span><span>2026</span></p>
-                  <p class="note"><b>Tech Stack:</b> Python, discord.py, Twitch API, Google Cloud</p>
+                  <p class="row"><span><b>SynthSET</b> <span class="sep">|</span> <i>Team Project, Architecture &amp; System Design Lead</i></span><span>Nov 2026 – Present</span></p>
+                  <p class="note"><a href="https://synthset-production.up.railway.app" target="_blank" rel="noopener noreferrer">synthset-production.up.railway.app</a></p>
                   <ul>
-                    <li>Gathered requirements from a streaming community's organizer and built a private bot posting live embed alerts when members go live on Twitch.</li>
-                    <li>Enabled custom organizer configurations for member profiles, including tailored embed colors and direct stream redirection buttons.</li>
-                    <li>Automated stream status tracking to update alerts upon stream conclusion with final title, category, and total duration.</li>
-                    <li>Deployed and maintained the bot on a Google Cloud VM running 24/7 for the community's live notifications.</li>
+                    <li>Led architecture and system-level design in a 4-person team's Software Design Specification for a synthetic image dataset tool.</li>
+                    <li>Designed a layered client/server MVC architecture across a browser client, Node.js/Express server, SQLite, and 3 external APIs.</li>
+                    <li>Created a UML component hierarchy and 4 sequence diagrams tracing each use case to the subsystems that carry it out.</li>
+                    <li>Defined performance and reliability requirements: sub-2s loads for 1,000 events, 95% success target, 3-retry failure handling.</li>
+                    <li>Set up the GitHub repository and continuous deployment to Railway, auto-redeploying the live site on every push to main.</li>
+                  </ul>
+                </div>
+                <div class="item">
+                  <p class="row"><span><b>FeeshTank</b> <span class="sep">|</span> <i>Client Project, Twitch Stream Overlay</i></span><span>Nov 2026 – Present</span></p>
+                  <p class="note"><a href="https://feeshtank-production.up.railway.app" target="_blank" rel="noopener noreferrer">feeshtank-production.up.railway.app</a></p>
+                  <ul>
+                    <li>Built a free full-stack TypeScript app (React, Fastify, PostgreSQL) where viewers' crayon drawings swim across a stream.</li>
+                    <li>Built a real-time approval queue over WebSockets where streamers keep each drawing for a stream, a week, or forever.</li>
+                    <li>Verified core flows with 60 Vitest unit/integration tests and Playwright end-to-end tests covering approvals and webhooks.</li>
+                    <li>Hardened the server with input validation (Zod), security headers, and rate limiting; containerized with Docker.</li>
+                  </ul>
+                </div>
+              </section>
+
+              <section>
+                <h4>Research</h4>
+                <div class="item">
+                  <p class="row"><span><b>Contrails</b> <span class="sep">|</span> <i>Cybersecurity Research Project, CMSC 4083</i></span><span>Fall 2026</span></p>
+                  <p class="note"><a href="https://contrails-production.up.railway.app" target="_blank" rel="noopener noreferrer">contrails-production.up.railway.app</a></p>
+                  <ul>
+                    <li>Researched how AI has changed cyberattacks, building a sourced timeline of 10 AI-enabled incidents from 2019 to 2026.</li>
+                    <li>Grouped incidents into 5 escalation levels, from AI-written phishing emails to AI agents carrying out intrusions.</li>
+                    <li>Compared AI growth with CVE, CISA KEV, and FBI IC3 data; found AI's role escalated while yearly totals stayed near trend.</li>
                   </ul>
                 </div>
               </section>
 
               <section>
                 <h4>Technical Skills</h4>
-                <p class="note"><b>Languages:</b> Python, Java, C++, TypeScript, HTML, CSS</p>
-                <p class="note"><b>Frameworks &amp; Libraries:</b> React, Node.js, Tailwind CSS</p>
-                <p class="note"><b>Databases:</b> PostgreSQL</p>
-                <p class="note"><b>Tools &amp; Infrastructure:</b> Git, GitHub, Docker, Railway, Google Cloud, OpenSpec</p>
-              </section>
-
-              <section>
-                <h4>Experience</h4>
-                <div class="item">
-                  <p class="row"><b>DoorDash Delivery Driver</b><span>Oklahoma City, OK <span class="sep">|</span> 2024 – Present</span></p>
-                  <p class="row sub"><i>Part-time job during studies</i></p>
-                </div>
+                <p class="note"><b>Languages:</b> C++, Python, Java, TypeScript, JavaScript, SQL, HTML/CSS</p>
+                <p class="note"><b>Frameworks:</b> Node.js, Express, Fastify, React</p>
+                <p class="note"><b>Testing:</b> Unit, integration, and end-to-end testing, Vitest, Playwright</p>
+                <p class="note"><b>Design &amp; Documentation:</b> UML (component, sequence, class diagrams), Software Design Specifications, MVC, layered architecture</p>
+                <p class="note"><b>Tools &amp; DevOps:</b> Git, GitHub, Docker, PostgreSQL, SQLite, Railway, VS Code</p>
               </section>
             </article>
           </div>
@@ -315,8 +359,8 @@
     </div>
   </div>
 
-  <script src="js/sky.js?v=20261110a" defer></script>
-  <script src="js/app.js?v=20261110a" defer></script>
-  <script src="js/trail.js?v=20261110a" defer></script>
+  <script src="js/sky.js?v=20261203a" defer></script>
+  <script src="js/app.js?v=20261203a" defer></script>
+  <script src="js/trail.js?v=20261203a" defer></script>
 </body>
 </html>
